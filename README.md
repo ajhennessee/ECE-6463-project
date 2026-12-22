@@ -19,8 +19,9 @@ Default configuration: 16 filter lanes, 100 MHz clock.
 | | Result | Evidence |
 |---|---|---|
 | Function | C simulation bit-exact with the Python model, 5 cases, 5 lane counts | [csim.txt](results/csim.txt) |
-| RTL | Co-simulation passes, bit-exact, 500 atoms | [checks](results/cosim_fcc500_nf16_checks.txt) |
+| RTL | Co-simulation passes, bit-exact, 500 and 4000 atoms | [500](results/cosim_fcc500_nf16_checks.txt), [4000](results/cosim_fcc4000_nf16_checks.txt) |
 | Speed, 500 atoms | One call every 28,421 cycles: 0.284 ms at 100 MHz, 3,518 calls/s | [cosim report](results/cosim_fcc500_nf16.rpt) |
+| Speed, 4000 atoms | 225,467 cycles per call: 2.255 ms at 100 MHz | [cosim report](results/cosim_fcc4000_nf16.rpt) |
 | Timing | 100 MHz met after place and route, slack 0.371 ns | [timing](results/impl_nf16_timing.rpt) |
 | Area after routing | 34% LUT, 18% FF, 53% DSP, 25% block RAM | [utilization](results/impl_nf16_utilization.rpt) |
 

@@ -8,7 +8,7 @@
 |---|---|
 | Eight-stage dataflow IP, 100 MHz | Built; timing met after place and route (IP alone) |
 | Choose NF from a synthesis sweep | NF = 16 |
-| 2.2 ms per 4000-atom step at NF = 16 | 2.26 ms in the updated model |
+| 2.2 ms per 4000-atom step at NF = 16 | 2.255 ms in co-simulation |
 | Python models, C simulation, co-simulation | Done |
 | Board run, speedup over the ARM CPU | Not done |
 | Stretch goals | Not started |

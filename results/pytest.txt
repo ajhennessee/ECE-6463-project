@@ -4,13 +4,13 @@ tests/test_cells.py::test_neighbor_offsets_order PASSED
 tests/test_cells.py::test_cell_start_invariants_and_permutation PASSED
 tests/test_cells.py::test_sort_is_stable_and_matches_counting_sort PASSED
 tests/test_cells.py::test_cell_clamp_at_box_edge PASSED
-tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors
-tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors
-tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors
-tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors
-tests/test_hls_csim.py::test_csim_bit_exact
-tests/test_hls_csim.py::test_csim_bit_exact
-tests/test_hls_csim.py::test_csim_bit_exact
+tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors[7.6] PASSED
+tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors[9.0] PASSED
+tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors[13.0] PASSED
+tests/test_cells.py::test_27_cells_find_exactly_the_brute_force_neighbors[25.0] PASSED
+tests/test_hls_csim.py::test_csim_bit_exact[1] PASSED
+tests/test_hls_csim.py::test_csim_bit_exact[8] PASSED
+tests/test_hls_csim.py::test_csim_bit_exact[16] PASSED
 tests/test_host_driver.py::test_driver_matches_kernel_model_bit_exact PASSED
 tests/test_host_driver.py::test_driver_set_box_and_repeat_calls PASSED
 tests/test_kernel_model.py::test_matches_float64_reference PASSED
@@ -19,10 +19,10 @@ tests/test_kernel_model.py::test_kernel_params PASSED
 tests/test_kernel_model.py::test_quantization_clamp_and_range PASSED
 tests/test_kernel_model.py::test_wraparound_is_minimum_image PASSED
 tests/test_kernel_model.py::test_boundary_pair_force PASSED
-tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor
-tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor
-tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor
-tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor
+tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor[7.5] PASSED
+tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor[8.55] PASSED
+tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor[17.1] PASSED
+tests/test_kernel_model.py::test_coarse_filter_never_rejects_a_true_neighbor[40.0] PASSED
 tests/test_kernel_model.py::test_invalid_pairs_contribute_exact_zero PASSED
 tests/test_kernel_model.py::test_float32_math_stays_float32 PASSED
 tests/test_kernel_model.py::test_accumulation_order_independence PASSED
@@ -30,20 +30,21 @@ tests/test_kernel_model.py::test_stats_are_consistent PASSED
 tests/test_lj.py::test_zero_force_at_potential_minimum PASSED
 tests/test_lj.py::test_repulsive_inside_minimum_even_though_potential_negative PASSED
 tests/test_lj.py::test_attractive_beyond_minimum PASSED
-tests/test_lj.py::test_force_is_minus_gradient
-tests/test_lj.py::test_force_is_minus_gradient
+tests/test_lj.py::test_force_is_minus_gradient[1.0-1.0] PASSED
+tests/test_lj.py::test_force_is_minus_gradient[0.7-1.3] PASSED
 tests/test_lj.py::test_newtons_third_law PASSED
 tests/test_lj.py::test_hand_computed_case PASSED
 tests/test_lj.py::test_vectorized_shapes PASSED
 tests/test_md.py::test_fcc_lattice PASSED
 tests/test_md.py::test_maxwell_boltzmann PASSED
 tests/test_md.py::test_nve_energy_conservation PASSED
-tests/test_perf_model.py::test_model_within_one_percent_of_cosim
-tests/test_perf_model.py::test_model_within_one_percent_of_cosim
+tests/test_perf_model.py::test_model_within_one_percent_of_cosim[fcc500-8] PASSED
+tests/test_perf_model.py::test_model_within_one_percent_of_cosim[fcc500-16] PASSED
+tests/test_perf_model.py::test_model_within_one_percent_of_cosim[fcc4000-16] PASSED
 tests/test_reference.py::test_cell_list_equals_brute_force PASSED
 tests/test_reference.py::test_cell_list_equals_brute_force_many_cells PASSED
 tests/test_reference.py::test_total_force_is_zero PASSED
 tests/test_reference.py::test_minimum_image_across_boundary PASSED
 tests/test_reference.py::test_cutoff_and_shift PASSED
 tests/test_vectors.py::test_round_trip PASSED
-============================== 48 passed in 1.64s ==============================
+============================== 49 passed in 1.93s ==============================
