@@ -14,7 +14,7 @@
 | Stretch goals | Not started |
 
 
-* **Repository:** https://github.com/ajhennessee/ECE-9463-project
+* **Repository:** https://github.com/ajhennessee/ECE-6463-project
 * **Team:** Andrew Hennessee
 * **Target:** Pynq-Z2 (Zynq-7020, `xc7z020clg400-1`), Vitis HLS + Vivado + PYNQ, 100 MHz PL clock
 
