@@ -64,6 +64,6 @@ if {[lsearch $steps cosim]  >= 0} { cosim_design -argv $case_dir -trace_level no
 if {[lsearch $steps impl]   >= 0} { export_design -flow impl -rtl verilog -format ip_catalog }
 if {[lsearch $steps export] >= 0} {
     export_design -format ip_catalog -description "Lennard-Jones force accelerator (NF=$cfg(NF))" \
-        -vendor "ece9463" -library "hls" -version "1.0"
+        -vendor "ece6463" -library "hls" -version "1.0"
 }
 exit

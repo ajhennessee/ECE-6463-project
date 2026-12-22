@@ -12,7 +12,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ece-9463-project"
+name = "ece-6463-project"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

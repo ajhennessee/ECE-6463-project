@@ -1,6 +1,6 @@
 # FPGA Accelerator for Lennard-Jones Molecular Dynamics
 
-ECE 9463 (Advanced Hardware Design) final project. An HLS IP for the Zynq-7020 (Pynq-Z2) that
+ECE 6463 (Advanced Hardware Design) final project. An HLS IP for the Zynq-7020 (Pynq-Z2) that
 computes the force on every atom for one molecular-dynamics timestep. The ARM CPU integrates the
 motion and calls the IP once per timestep.
 

@@ -53,7 +53,7 @@ set_property -dict [list \
 
 # --- The accelerator ---
 # VLNV from export_design in hls/run_hls.tcl.
-set lj [create_bd_cell -type ip -vlnv ece9463:hls:lj_forces:1.0 lj_forces_0]
+set lj [create_bd_cell -type ip -vlnv ece6463:hls:lj_forces:1.0 lj_forces_0]
 
 # Control: GP0 -> AXI-Lite.
 apply_bd_automation -rule xilinx.com:bd_rule:axi4 \
