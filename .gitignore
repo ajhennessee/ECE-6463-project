@@ -4,13 +4,20 @@ __pycache__/
 .pytest_cache/
 .venv/
 
-# # --- macOS ---
-# .DS_Store
+# --- macOS ---
+.DS_Store
 
-# # --- Vitis HLS / Vivado build output ---
-# # Generated and large. Commit the summary reports you want graded on purpose
-# # (e.g. copy csynth.rpt into a results/ folder) instead of whole build dirs.
-# .Xil/
-# *.jou
-# *.log
-# *_prj/
+# --- Vitis HLS / Vivado build output (reports to keep are copied into results/) ---
+.Xil/
+*.jou
+*.log
+*_prj/
+
+# --- Generated test vectors (regenerate with scripts/gen_vectors.py) ---
+vectors/
+
+# --- Build output of this project's scripts ---
+hls/build/
+hls/nf_sweep.csv
+hw/build/
+hw/overlay/

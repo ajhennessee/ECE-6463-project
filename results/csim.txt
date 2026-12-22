@@ -1,0 +1,161 @@
+make csim: HLS C++ compiled with the local compiler, every case at every NF.
+fcc500     N=  500 L=  8.550 nc=3 rms|F|=  13.3101 max|dF|/rms|F|=4.93e-06 PE/atom= -5.6065
+liquid500  N=  500 L=  8.550 nc=3 rms|F|=  28.5018 max|dF|/rms|F|=2.66e-06 PE/atom= -4.6941 T=1.000
+fcc4000    N= 4000 L= 17.100 nc=6 rms|F|=  13.9237 max|dF|/rms|F|=4.52e-06 PE/atom= -5.5947
+dilute     N=  256 L= 30.000 nc=8 rms|F|=   1.1545 max|dF|/rms|F|=5.26e-06 PE/atom= -0.0622
+boundary2  N=    2 L=  8.000 nc=3 rms|F|=   2.3964 max|dF|/rms|F|=2.33e-08 PE/atom= -0.3847
+INFO: n=2 nc=3 NF=1 thr=1677863493 scale=1.86264515e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 2 of 2 records written, second call identical
+INFO: bit-exact vs model_force.bin (8 words)
+INFO: rms|F_ref| = 1.383567e+00   max|dF| = 5.595e-08   max|dF|/rms = 4.044e-08  (limit 1e-4)
+INFO: PE_ref = -7.6938351206e-01  PE_hls = -7.6938354969e-01  |dPE|/|PE| = 4.891e-08  (limit 1e-5)
+PASS: vectors/boundary2
+INFO: n=256 nc=8 NF=1 thr=119342488 scale=6.98491931e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 256 of 256 records written, second call identical
+INFO: bit-exact vs model_force.bin (1024 words)
+INFO: rms|F_ref| = 6.665243e-01   max|dF| = 6.076e-06   max|dF|/rms = 9.115e-06  (limit 1e-4)
+INFO: PE_ref = -1.5919505533e+01  PE_hls = -1.5919504315e+01  |dPE|/|PE| = 7.652e-08  (limit 1e-5)
+PASS: vectors/dilute
+INFO: n=4000 nc=6 NF=1 thr=367280924 scale=3.98134814e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 4000 of 4000 records written, second call identical
+INFO: bit-exact vs model_force.bin (16000 words)
+INFO: rms|F_ref| = 8.038853e+00   max|dF| = 6.290e-05   max|dF|/rms = 7.825e-06  (limit 1e-4)
+INFO: PE_ref = -2.2378845749e+04  PE_hls = -2.2378841473e+04  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc4000
+INFO: n=500 nc=3 NF=1 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: n=500 nc=3 NF=1 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 1.645554e+01   max|dF| = 7.570e-05   max|dF|/rms = 4.600e-06  (limit 1e-4)
+INFO: PE_ref = -2.3470291965e+03  PE_hls = -2.3470289599e+03  |dPE|/|PE| = 1.008e-07  (limit 1e-5)
+PASS: vectors/liquid500
+*** NF=1: all cases passed ***
+INFO: n=2 nc=3 NF=2 thr=1677863493 scale=1.86264515e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 2 of 2 records written, second call identical
+INFO: bit-exact vs model_force.bin (8 words)
+INFO: rms|F_ref| = 1.383567e+00   max|dF| = 5.595e-08   max|dF|/rms = 4.044e-08  (limit 1e-4)
+INFO: PE_ref = -7.6938351206e-01  PE_hls = -7.6938354969e-01  |dPE|/|PE| = 4.891e-08  (limit 1e-5)
+PASS: vectors/boundary2
+INFO: n=256 nc=8 NF=2 thr=119342488 scale=6.98491931e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 256 of 256 records written, second call identical
+INFO: bit-exact vs model_force.bin (1024 words)
+INFO: rms|F_ref| = 6.665243e-01   max|dF| = 6.076e-06   max|dF|/rms = 9.115e-06  (limit 1e-4)
+INFO: PE_ref = -1.5919505533e+01  PE_hls = -1.5919504315e+01  |dPE|/|PE| = 7.652e-08  (limit 1e-5)
+PASS: vectors/dilute
+INFO: n=4000 nc=6 NF=2 thr=367280924 scale=3.98134814e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 4000 of 4000 records written, second call identical
+INFO: bit-exact vs model_force.bin (16000 words)
+INFO: rms|F_ref| = 8.038853e+00   max|dF| = 6.290e-05   max|dF|/rms = 7.825e-06  (limit 1e-4)
+INFO: PE_ref = -2.2378845749e+04  PE_hls = -2.2378841473e+04  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc4000
+INFO: n=500 nc=3 NF=2 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: n=500 nc=3 NF=2 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 1.645554e+01   max|dF| = 7.570e-05   max|dF|/rms = 4.600e-06  (limit 1e-4)
+INFO: PE_ref = -2.3470291965e+03  PE_hls = -2.3470289599e+03  |dPE|/|PE| = 1.008e-07  (limit 1e-5)
+PASS: vectors/liquid500
+*** NF=2: all cases passed ***
+INFO: n=2 nc=3 NF=4 thr=1677863493 scale=1.86264515e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 2 of 2 records written, second call identical
+INFO: bit-exact vs model_force.bin (8 words)
+INFO: rms|F_ref| = 1.383567e+00   max|dF| = 5.595e-08   max|dF|/rms = 4.044e-08  (limit 1e-4)
+INFO: PE_ref = -7.6938351206e-01  PE_hls = -7.6938354969e-01  |dPE|/|PE| = 4.891e-08  (limit 1e-5)
+PASS: vectors/boundary2
+INFO: n=256 nc=8 NF=4 thr=119342488 scale=6.98491931e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 256 of 256 records written, second call identical
+INFO: bit-exact vs model_force.bin (1024 words)
+INFO: rms|F_ref| = 6.665243e-01   max|dF| = 6.076e-06   max|dF|/rms = 9.115e-06  (limit 1e-4)
+INFO: PE_ref = -1.5919505533e+01  PE_hls = -1.5919504315e+01  |dPE|/|PE| = 7.652e-08  (limit 1e-5)
+PASS: vectors/dilute
+INFO: n=4000 nc=6 NF=4 thr=367280924 scale=3.98134814e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 4000 of 4000 records written, second call identical
+INFO: bit-exact vs model_force.bin (16000 words)
+INFO: rms|F_ref| = 8.038853e+00   max|dF| = 6.290e-05   max|dF|/rms = 7.825e-06  (limit 1e-4)
+INFO: PE_ref = -2.2378845749e+04  PE_hls = -2.2378841473e+04  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc4000
+INFO: n=500 nc=3 NF=4 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: n=500 nc=3 NF=4 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 1.645554e+01   max|dF| = 7.570e-05   max|dF|/rms = 4.600e-06  (limit 1e-4)
+INFO: PE_ref = -2.3470291965e+03  PE_hls = -2.3470289599e+03  |dPE|/|PE| = 1.008e-07  (limit 1e-5)
+PASS: vectors/liquid500
+*** NF=4: all cases passed ***
+INFO: n=2 nc=3 NF=8 thr=1677863493 scale=1.86264515e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 2 of 2 records written, second call identical
+INFO: bit-exact vs model_force.bin (8 words)
+INFO: rms|F_ref| = 1.383567e+00   max|dF| = 5.595e-08   max|dF|/rms = 4.044e-08  (limit 1e-4)
+INFO: PE_ref = -7.6938351206e-01  PE_hls = -7.6938354969e-01  |dPE|/|PE| = 4.891e-08  (limit 1e-5)
+PASS: vectors/boundary2
+INFO: n=256 nc=8 NF=8 thr=119342488 scale=6.98491931e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 256 of 256 records written, second call identical
+INFO: bit-exact vs model_force.bin (1024 words)
+INFO: rms|F_ref| = 6.665243e-01   max|dF| = 6.076e-06   max|dF|/rms = 9.115e-06  (limit 1e-4)
+INFO: PE_ref = -1.5919505533e+01  PE_hls = -1.5919504315e+01  |dPE|/|PE| = 7.652e-08  (limit 1e-5)
+PASS: vectors/dilute
+INFO: n=4000 nc=6 NF=8 thr=367280924 scale=3.98134814e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 4000 of 4000 records written, second call identical
+INFO: bit-exact vs model_force.bin (16000 words)
+INFO: rms|F_ref| = 8.038853e+00   max|dF| = 6.290e-05   max|dF|/rms = 7.825e-06  (limit 1e-4)
+INFO: PE_ref = -2.2378845749e+04  PE_hls = -2.2378841473e+04  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc4000
+INFO: n=500 nc=3 NF=8 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: n=500 nc=3 NF=8 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 1.645554e+01   max|dF| = 7.570e-05   max|dF|/rms = 4.600e-06  (limit 1e-4)
+INFO: PE_ref = -2.3470291965e+03  PE_hls = -2.3470289599e+03  |dPE|/|PE| = 1.008e-07  (limit 1e-5)
+PASS: vectors/liquid500
+*** NF=8: all cases passed ***
+INFO: n=2 nc=3 NF=16 thr=1677863493 scale=1.86264515e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 2 of 2 records written, second call identical
+INFO: bit-exact vs model_force.bin (8 words)
+INFO: rms|F_ref| = 1.383567e+00   max|dF| = 5.595e-08   max|dF|/rms = 4.044e-08  (limit 1e-4)
+INFO: PE_ref = -7.6938351206e-01  PE_hls = -7.6938354969e-01  |dPE|/|PE| = 4.891e-08  (limit 1e-5)
+PASS: vectors/boundary2
+INFO: n=256 nc=8 NF=16 thr=119342488 scale=6.98491931e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 256 of 256 records written, second call identical
+INFO: bit-exact vs model_force.bin (1024 words)
+INFO: rms|F_ref| = 6.665243e-01   max|dF| = 6.076e-06   max|dF|/rms = 9.115e-06  (limit 1e-4)
+INFO: PE_ref = -1.5919505533e+01  PE_hls = -1.5919504315e+01  |dPE|/|PE| = 7.652e-08  (limit 1e-5)
+PASS: vectors/dilute
+INFO: n=4000 nc=6 NF=16 thr=367280924 scale=3.98134814e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 4000 of 4000 records written, second call identical
+INFO: bit-exact vs model_force.bin (16000 words)
+INFO: rms|F_ref| = 8.038853e+00   max|dF| = 6.290e-05   max|dF|/rms = 7.825e-06  (limit 1e-4)
+INFO: PE_ref = -2.2378845749e+04  PE_hls = -2.2378841473e+04  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc4000
+INFO: n=500 nc=3 NF=16 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: n=500 nc=3 NF=16 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: 500 of 500 records written, second call identical
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 1.645554e+01   max|dF| = 7.570e-05   max|dF|/rms = 4.600e-06  (limit 1e-4)
+INFO: PE_ref = -2.3470291965e+03  PE_hls = -2.3470289599e+03  |dPE|/|PE| = 1.008e-07  (limit 1e-5)
+PASS: vectors/liquid500
+*** NF=16: all cases passed ***

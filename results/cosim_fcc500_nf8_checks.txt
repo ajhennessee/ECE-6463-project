@@ -1,0 +1,12 @@
+Extract of the Vitis log, NF=8, fcc500, one call. First block: C simulation. Second: RTL.
+INFO: n=500 nc=3 NF=8 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: n=500 nc=3 NF=8 thr=1468990921 scale=1.99067407e-09 rc2=6.25 sigma2=1 eps=1 ecut=-0.0163168907
+INFO: bit-exact vs model_force.bin (2000 words)
+INFO: rms|F_ref| = 7.684603e+00   max|dF| = 6.556e-05   max|dF|/rms = 8.531e-06  (limit 1e-4)
+INFO: PE_ref = -2.8032651394e+03  PE_hls = -2.8032646036e+03  |dPE|/|PE| = 1.911e-07  (limit 1e-5)
+PASS: vectors/fcc500
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
